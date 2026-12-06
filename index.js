@@ -44,7 +44,7 @@ const disco = async (msg) => {
  */
 const takeShotStill = () => {
     // rpicam-stillを使い、'-o -' でstdoutに画像データを出力させる
-    const proc = spawn('rpicam-still', ['--nopreview', '-t', '1', '--width', '640', '--height', '480', '-o', '-']);
+    const proc = spawn('rpicam-still', ['--nopreview', '-t', '1000', '--width', '640', '--height', '480', '-o', '-']);
     
     const chunks = [];
     let stderrOutput = '';
