@@ -1,10 +1,11 @@
 import { spawn } from "child_process";
-import Config from 'config';
 import { Gpio } from 'onoff';
 import { dirname } from 'path';
 import { fileURLToPath } from 'url';
 
 process.env["NODE_CONFIG_DIR"] = dirname(fileURLToPath(import.meta.url)) + "/config/";
+const { default: Config } = await import('config');
+
 
 // インターホンA接点入力設定
 const button = new Gpio(Config.get('gpio.pin'), 'in', 'both');
@@ -39,7 +40,7 @@ const disco = async (msg) => {
 };
 
 /**
- * libcamera-jpegを使用して写真を撮影し、Discordにアップロードします。
+ * rpicam-stillを使用して写真を撮影し、Discordにアップロードします。
  */
 const takeShotStill = () => {
     // rpicam-stillを使い、'-o -' でstdoutに画像データを出力させる
