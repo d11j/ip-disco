@@ -1,11 +1,11 @@
 {
     "discord": {
-        "webhookUrl": "https://discordapp.com/api/webhooks/073007300730073000/ahoyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+        "webhookUrl": "http://localhost:3002/webhook"
     },
     "camera": {
-        "snapWait": 5000
+        "snapWait": 3000
     },
     "gpio": {
-        "pin": 4
+        "pin": 575
     }
 }
